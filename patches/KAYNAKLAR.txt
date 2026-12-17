@@ -1,0 +1,2 @@
+desktop/tdesktop: https://github.com/telegramdesktop/tdesktop.git @ bf4f714036f21c750d535dab199c811b3f9bfdd4
+desktop/tdesktop/Telegram/lib_webview: https://github.com/desktop-app/lib_webview.git @ 0948a2996df1733dc71f9374cef67347700ecb24
